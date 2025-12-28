@@ -1,0 +1,1 @@
+# cd C:\Users\ARYAN\Desktop\LLM\Langchain_LLM && .\aivenv\Scripts\activatee

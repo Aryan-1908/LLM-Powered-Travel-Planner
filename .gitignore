@@ -1,0 +1,10 @@
+#env file
+.env
+
+aivenv/
+
+__pycache__/
+
+.vscode/
+
+     
